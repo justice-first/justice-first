@@ -1,0 +1,38 @@
+{
+  "systemSetup": [
+    {
+      "name": "Install Wrangler CLI",
+      "command": "npm i -g wrangler"
+    }
+  ],
+  "templateName": "custom",
+  "projectDependencies": [],
+  "codeChecks": [],
+  "buildSteps": [],
+  "runStep": [
+    {
+      "name": "Run Dev Server",
+      "command": "wrangler dev --port 4000 --ip 0.0.0.0",
+      "port": 4000
+    }
+  ],
+  "deploySteps": [
+    {
+      "name": "Deploy Worker",
+      "command": "wrangler deploy"
+    }
+  ],
+  "cleanupFiles": [
+    ".wrangler/**",
+    ".env",
+    ".ideavo/config",
+    ".ideavo/template"
+  ],
+  "packageManager": "npm",
+  "envPaths": [
+    {
+      "name": "default",
+      "path": ".env"
+    }
+  ]
+}

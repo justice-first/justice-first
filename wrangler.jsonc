@@ -10,5 +10,17 @@
   },
   "compatibility_flags": [
     "nodejs_compat"
-  ]
+  ],
+  "dev": {
+    "ip": "0.0.0.0",
+    "port": 4000,
+    "allowed_hosts": [
+      "e2b.app",
+      "*.e2b.app",
+      "agent37.app",
+      "*.agent37.app",
+      "on.boat.dev",
+      "*.on.boat.dev"
+    ]
+  }
 }
